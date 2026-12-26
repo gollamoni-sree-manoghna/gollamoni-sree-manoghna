@@ -74,7 +74,7 @@ An anime discovery platform designed to help users explore and discover anime th
 
 **Focus:** Web Development, User Experience, and Anime Discovery.
 
-🔗 [View Repository](https://github.com/gollamonisreemanoghna-code/AniVoid-Anime-Discovery)
+🔗 [View Repository](https://github.com/gollamoni-sree-manoghna/AniVoid-Anime-Discovery)
 
 #### 🛡️ SheltX – AI-Powered Safety Application
 
@@ -82,25 +82,25 @@ An application focused on leveraging AI and technology to provide intelligent sa
 
 **Focus:** Artificial Intelligence, Application Development, and Problem Solving.
 
-🔗 [View Repository](https://github.com/gollamonisreemanoghna-code/SheltX)
+🔗 [View Repository](https://github.com/gollamoni-sree-manoghna/SheltX)
 
 #### 💻 C Programming
 
 A collection of C programming practice and learning exercises focused on strengthening programming fundamentals.
 
-🔗 [View Repository](https://github.com/gollamonisreemanoghna-code/C-)
+🔗 [View Repository](https://github.com/gollamoni-sree-manoghna/C-)
 
 #### 📚 Data Structures
 
 A repository dedicated to learning and practicing fundamental Data Structures concepts.
 
-🔗 [View Repository](https://github.com/gollamonisreemanoghna-code/Data-structures-)
+🔗 [View Repository](https://github.com/gollamoni-sree-manoghna/Data-structures-)
 
 #### 🌐 HTML & CSS
 
 Frontend development practice, exploring web page structure, styling, and design fundamentals.
 
-🔗 [View Repository](https://github.com/gollamonisreemanoghna-code/HTML-CSS)
+🔗 [View Repository](https://github.com/gollamoni-sree-manoghna/HTML-CSS)
 
 ---
 
@@ -121,8 +121,8 @@ Some of the certifications and learning achievements from my professional journe
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gollamoni-sree-manoghna&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gollamoni-sree-manoghna&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=gollamoni-sree-manoghna&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gollamoni-sree-manoghna&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
