@@ -121,12 +121,12 @@ Some of the certifications and learning achievements from my professional journe
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gollamonisreemanoghna-code&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gollamonisreemanoghna-code&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gollamoni-sree-manoghna&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gollamoni-sree-manoghna&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gollamonisreemanoghna-code&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gollamoni-sree-manoghna&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -149,7 +149,7 @@ I regularly practice coding problems to improve my logical thinking, algorithmic
   <a href="https://www.linkedin.com/in/sree-manoghna-gollamoni" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/gollamonisreemanoghna-code" target="_blank" rel="noopener noreferrer">
+  <a href="https://github.com/gollamoni-sree-manoghna" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://leetcode.com/u/sree_manoghna/" target="_blank" rel="noopener noreferrer">
@@ -173,7 +173,7 @@ Whether it's developing a web application, experimenting with Artificial Intelli
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gollamonisreemanoghna-code&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=gollamoni-sree-manoghna&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
 </p>
 
 <p align="center">
