@@ -24,7 +24,7 @@ I believe in learning by building, experimenting with ideas, and turning concept
 - 🔭 Working on creative projects that combine technology and innovation.
 - 🤝 Open to collaborating on AI, Web Development, and Open-Source projects.
 - 📍 Based in Hyderabad, Telangana, India.
-- 📫 Reach me at: [**gollamonisreemanoghna@gmail.com**](mailto\:gollamonisreemanoghna@gmail.com)
+- 📫 Reach me at: [gollamonisreemanoghna@gmail.com](mailto:gollamonisreemanoghna@gmail.com)
 
 ---
 
@@ -32,27 +32,27 @@ I believe in learning by building, experimenting with ideas, and turning concept
 
 #### Programming Languages
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js,ts](https://skillicons.dev/icons?i=c,cpp,python,java,js,ts)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts" alt="C, C++, Python, Java, JavaScript, TypeScript" />
+</p>
 
 #### Frontend Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="HTML, CSS, React, Tailwind CSS" />
+</p>
 
 #### Backend & Databases
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB, MySQL" />
+</p>
 
 #### Tools & Platforms
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino](https://skillicons.dev/icons?i=git,github,vscode,arduino)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" alt="Git, GitHub, VS Code, Arduino" />
+</p>
 
 #### Areas of Interest
 
@@ -120,9 +120,14 @@ Some of the certifications and learning achievements from my professional journe
 
 ### 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=gollamonisreemanoghna-code&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=gollamonisreemanoghna-code\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gollamonisreemanoghna-code&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gollamonisreemanoghna-code\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gollamonisreemanoghna-code&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gollamonisreemanoghna-code&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=gollamonisreemanoghna-code&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=gollamonisreemanoghna-code\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gollamonisreemanoghna-code&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
@@ -130,13 +135,30 @@ Some of the certifications and learning achievements from my professional journe
 
 I regularly practice coding problems to improve my logical thinking, algorithmic understanding, and problem-solving skills.
 
-\<p align="center">   \<a href="[https://leetcode.com/u/sree_manoghna/](https://leetcode.com/u/sree_manoghna/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   \</a> \</p>
+<p align="center">
+  <a href="https://leetcode.com/u/sree_manoghna/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+</p>
 
 ---
 
 ### 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/sree-manoghna-gollamoni](https://www.linkedin.com/in/sree-manoghna-gollamoni)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/gollamonisreemanoghna-code](https://github.com/gollamonisreemanoghna-code)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://leetcode.com/u/sree_manoghna/](https://leetcode.com/u/sree_manoghna/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   \</a>   \<a href="mailto\:gollamonisreemanoghna\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/sree-manoghna-gollamoni" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/gollamonisreemanoghna-code" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://leetcode.com/u/sree_manoghna/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="mailto:gollamonisreemanoghna@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
 ---
 
@@ -150,10 +172,10 @@ Whether it's developing a web application, experimenting with Artificial Intelli
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=gollamonisreemanoghna-code&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=gollamonisreemanoghna-code\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gollamonisreemanoghna-code&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
+</p>
 
-\<p align="center">
-&#x20; ⭐ If you find my projects interesting, feel free to explore my repositories and connect with me!
-\</p>
+<p align="center">
+  ⭐ If you find my projects interesting, feel free to explore my repositories and connect with me!
+</p>
